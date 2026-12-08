@@ -1,0 +1,5 @@
+#  sequence              len  GC%    Tm_NN  Wallace  GC_basic  GC_salt  Wallace-NN
+-  --------------------  ---  -----  -----  -------  --------  -------  ----------
+1  AATTAATTAATTAATTAA    18   0.0    29.46  36.00    27.54     22.40    6.54
+2  GCTACGATCGATCGTACGTA  20   50.0   53.44  60.00    51.78     46.65    6.56
+3  GCGCGCGCGCGCGCGCGCGC  20   100.0  80.08  80.00    72.28     67.15    -0.08

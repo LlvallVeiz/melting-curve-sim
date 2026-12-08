@@ -1,0 +1,10 @@
+>synth_at_rich_18 SYNTHETIC sequence invented for this project; not from any organism
+AATTAATTAATTAATTAA
+>synth_balanced_20 SYNTHETIC sequence invented for this project; not from any organism
+GCTACGATCGATCGTACGTA
+>synth_gc_rich_20 SYNTHETIC sequence invented for this project; not from any organism
+GCGCGCGCGCGCGCGCGCGC
+>synth_reference_28 sequence used in the Biopython MeltingTemp documentation examples
+CGTTCCAAAGATGTGGGCATGAGCTTAC
+>synth_long_160 SYNTHETIC 160-nt repeat for the domain-mode curve example
+ACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGTACGT

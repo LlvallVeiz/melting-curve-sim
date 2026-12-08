@@ -1,0 +1,8 @@
+Sequence:            GCTACGATCGATCGTACGTA
+Length:              20 nt, GC 50.00%
+Curve model:         two-state
+Tm (nearest-neigh.): 53.44 C
+Tm (curve 50%):      53.44 C
+-dF/dT peak:         54.00 C (peak 0.12826 /C)
+Transition width:    8.71 C (10% to 90% melted)
+Curve CSV written to output-curve.csv (161 points)

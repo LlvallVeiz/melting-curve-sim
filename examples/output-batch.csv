@@ -1,0 +1,6 @@
+id,length,gc_percent,tm_nn_c,tm_wallace_c,tm_gc_basic_c,tm_gc_salt_adj_c,dh_kcal_mol,dg37_kcal_mol,self_complementary
+synth_at_rich_18,18,0,29.46,36,27.54,22.4,-124.1,-7.13,false
+synth_balanced_20,20,50,53.44,60,51.78,46.65,-160,-18.278,false
+synth_gc_rich_20,20,100,80.08,80,72.28,67.15,-193.2,-32.931,true
+synth_reference_28,28,50,61.92,84,61.39,56.3,-222.9,-26.803,false
+synth_long_160,160,50,77.85,480,81.2,76.18,-1372.2,-169.07,true

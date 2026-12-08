@@ -1,0 +1,18 @@
+Sequence:            GCTACGATCGATCGTACGTA
+Length:              20 nt
+GC content:          50.00% (A=5 C=5 G=5 T=5)
+Self-complementary:  no
+Na-equivalent:       50.000 mM (von Ahsen 2001)
+Ct (total strands):  250 nM
+
+Nearest-neighbor (SantaLucia 1998 unified):
+  dH:                -160.000 kcal/mol
+  dS (1 M NaCl):     -436.000 cal/(mol*K)
+  dS (salt-corr.):   -456.946 cal/(mol*K)
+  dG37 (salt-corr.): -18.278 kcal/mol
+  Tm:                53.44 C
+
+Simple methods (delta vs nearest-neighbor):
+  Wallace rule:      60.00 C (6.56 C)
+  GC basic:          51.78 C (-1.66 C)
+  GC salt-adjusted:  46.65 C (-6.79 C)
